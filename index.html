@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Noir — Premier Digital Casino</title>
+    <meta name="description" content="Experience the pinnacle of luxury gaming. Private tables, VIP concierge, and instant withdrawals.">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-container">
+            <button class="nav-logo" aria-label="Scroll to top">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 2L25 15H38L27.5 23L32 36L20 28L8 36L12.5 23L2 15H15L20 2Z" fill="url(#goldGradient)"/>
+                    <defs>
+                        <linearGradient id="goldGradient" x1="20" y1="2" x2="20" y2="36" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#D4AF37"/>
+                            <stop offset="1" stop-color="#8B7355"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">LUNA NOIR</span>
+            </button>
+            
+            <div class="nav-links">
+                <a href="#games" class="nav-link">Games</a>
+                <a href="plans.html" class="nav-link">Plans</a>
+                <a href="#vip" class="nav-link">VIP Lounge</a>
+                <a href="affiliate.html" class="nav-link">Affiliate</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="signin.html" class="btn-secondary">Sign In</a>
+                <a href="signup.html" class="btn-primary">Join Now</a>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-label">Private. Exclusive. Refined.</div>
+            <h1 class="hero-title">Where Fortune<br>Meets Elegance</h1>
+            <p class="hero-subtitle">Experience gaming reimagined. Curated tables, instant withdrawals, and a VIP concierge at your service.</p>
+            <div class="hero-actions">
+                <a href="signup.html" class="btn-primary btn-large">Enter Luna Noir</a>
+                <button class="btn-ghost btn-large" id="exploreGamesBtn">Explore Games</button>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-value">$24M+</div>
+                    <div class="stat-label">Paid Out Monthly</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-value">15K+</div>
+                    <div class="stat-label">VIP Members</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Elite Support</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Games Showcase -->
+    <section class="games" id="games">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-label">Signature Collection</div>
+                <h2 class="section-title">Curated Excellence</h2>
+                <p class="section-subtitle">Hand-picked tables and premium slots designed for the discerning player</p>
+            </div>
+            
+            <div class="games-grid">
+                <!-- Classic Games -->
+                <div class="game-card reveal-up" data-game="blackjack">
+                    <div class="game-image">
+                        <svg class="game-icon" viewBox="0 0 120 120" fill="none">
+                            <rect x="20" y="30" width="35" height="50" rx="4" fill="#1a1a1a" stroke="url(#cardGradient)" stroke-width="2"/>
+                            <rect x="65" y="40" width="35" height="50" rx="4" fill="#1a1a1a" stroke="url(#cardGradient)" stroke-width="2"/>
+                            <text x="37" y="60" font-size="20" fill="#D4AF37" font-weight="bold">A</text>
+                            <text x="82" y="70" font-size="20" fill="#D4AF37" font-weight="bold">K</text>
+                            <defs>
+                                <linearGradient id="cardGradient" x1="0" y1="0" x2="0" y2="1">
+                                    <stop stop-color="#047857" opacity="0.6"/>
+                                    <stop offset="1" stop-color="#065f46" opacity="0.3"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="game-overlay">
+                            <button class="game-btn">View Table</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Blackjack Royal</h3>
+                        <p class="game-description">Classic 21 with VIP side bets</p>
+                        <div class="game-meta">
+                            <span class="game-stakes">$25 — $50,000</span>
+                            <span class="game-badge">Live Dealer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card reveal-up" data-game="roulette">
+                    <div class="game-image">
+                        <svg class="game-icon" viewBox="0 0 120 120" fill="none">
+                            <circle cx="60" cy="60" r="40" fill="#1a1a1a" stroke="url(#rouletteGradient)" stroke-width="3"/>
+                            <circle cx="60" cy="60" r="30" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.3"/>
+                            <circle cx="60" cy="60" r="20" fill="none" stroke="#047857" stroke-width="1" opacity="0.5"/>
+                            <circle cx="60" cy="60" r="4" fill="#D4AF37"/>
+                            <defs>
+                                <linearGradient id="rouletteGradient" x1="0" y1="0" x2="1" y2="1">
+                                    <stop stop-color="#047857"/>
+                                    <stop offset="1" stop-color="#1e40af"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="game-overlay">
+                            <button class="game-btn">View Table</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">European Roulette</h3>
+                        <p class="game-description">Zero-edge precision wheel</p>
+                        <div class="game-meta">
+                            <span class="game-stakes">$10 — $100,000</span>
+                            <span class="game-badge">Private Tables</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card reveal-up" data-game="poker">
+                    <div class="game-image">
+                        <svg class="game-icon" viewBox="0 0 120 120" fill="none">
+                            <rect x="15" y="40" width="30" height="42" rx="3" fill="#1a1a1a" stroke="#047857" stroke-width="1.5"/>
+                            <rect x="45" y="35" width="30" height="42" rx="3" fill="#1a1a1a" stroke="#1e40af" stroke-width="1.5"/>
+                            <rect x="75" y="40" width="30" height="42" rx="3" fill="#1a1a1a" stroke="#D4AF37" stroke-width="1.5"/>
+                            <text x="30" y="65" font-size="14" fill="#047857" font-weight="bold">♠</text>
+                            <text x="60" y="60" font-size="14" fill="#1e40af" font-weight="bold">♦</text>
+                            <text x="90" y="65" font-size="14" fill="#D4AF37" font-weight="bold">♣</text>
+                        </svg>
+                        <div class="game-overlay">
+                            <button class="game-btn">View Table</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Texas Hold'em Elite</h3>
+                        <p class="game-description">High-stakes tournament room</p>
+                        <div class="game-meta">
+                            <span class="game-stakes">$100 — $250,000</span>
+                            <span class="game-badge">Pro Tables</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card reveal-up" data-game="baccarat">
+                    <div class="game-image">
+                        <svg class="game-icon" viewBox="0 0 120 120" fill="none">
+                            <rect x="25" y="35" width="70" height="50" rx="6" fill="#1a1a1a" stroke="url(#baccaratGradient)" stroke-width="2"/>
+                            <circle cx="45" cy="60" r="8" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+                            <circle cx="75" cy="60" r="8" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+                            <line x1="60" y1="45" x2="60" y2="75" stroke="#047857" stroke-width="1" opacity="0.5"/>
+                            <defs>
+                                <linearGradient id="baccaratGradient" x1="0" y1="0" x2="1" y2="0">
+                                    <stop stop-color="#1e40af"/>
+                                    <stop offset="1" stop-color="#047857"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="game-overlay">
+                            <button class="game-btn">View Table</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Baccarat Prestige</h3>
+                        <p class="game-description">Premium banker experience</p>
+                        <div class="game-meta">
+                            <span class="game-stakes">$50 — $500,000</span>
+                            <span class="game-badge">VIP Only</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slots -->
+                <div class="game-card reveal-up" data-game="slot1">
+                    <div class="game-image">
+                        <svg class="game-icon" viewBox="0 0 120 120" fill="none">
+                            <rect x="30" y="25" width="60" height="70" rx="4" fill="#1a1a1a" stroke="#D4AF37" stroke-width="2"/>
+                            <rect x="40" y="35" width="12" height="50" rx="2" fill="url(#slotGradient1)"/>
+                            <rect x="54" y="35" width="12" height="50" rx="2" fill="url(#slotGradient2)"/>
+                            <rect x="68" y="35" width="12" height="50" rx="2" fill="url(#slotGradient3)"/>
+                            <circle cx="60" cy="60" r="3" fill="#D4AF37"/>
+                            <defs>
+                                <linearGradient id="slotGradient1" x1="0" y1="0" x2="0" y2="1">
+                                    <stop stop-color="#047857"/>
+                                    <stop offset="1" stop-color="#064e3b"/>
+                                </linearGradient>
+                                <linearGradient id="slotGradient2" x1="0" y1="0" x2="0" y2="1">
+                                    <stop stop-color="#1e40af"/>
+                                    <stop offset="1" stop-color="#1e3a8a"/>
+                                </linearGradient>
+                                <linearGradient id="slotGradient3" x1="0" y1="0" x2="0" y2="1">
+                                    <stop stop-color="#D4AF37"/>
+                                    <stop offset="1" stop-color="#8B7355"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="game-overlay">
+                            <button class="game-btn">View Game</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Midnight Fortune</h3>
+                        <p class="game-description">7-figure progressive jackpot</p>
+                        <div class="game-meta">
+                            <span class="game-stakes">$1 — $500</span>
+                            <span class="game-badge game-badge-hot">Hot</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card reveal-up" data-game="slot2">
+                    <div class="game-image">
+                        <svg class="game-icon" viewBox="0 0 120 120" fill="none">
+                            <rect x="30" y="25" width="60" height="70" rx="4" fill="#1a1a1a" stroke="#1e40af" stroke-width="2"/>
+                            <polygon points="60,40 70,60 60,80 50,60" fill="url(#diamondGradient)"/>
+                            <circle cx="45" cy="50" r="4" fill="#D4AF37" opacity="0.6"/>
+                            <circle cx="75" cy="70" r="4" fill="#047857" opacity="0.6"/>
+                            <defs>
+                                <linearGradient id="diamondGradient" x1="0" y1="0" x2="1" y2="1">
+                                    <stop stop-color="#D4AF37"/>
+                                    <stop offset="0.5" stop-color="#1e40af"/>
+                                    <stop offset="1" stop-color="#047857"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="game-overlay">
+                            <button class="game-btn">View Game</button>
+                        </div>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">Diamond Dynasty</h3>
+                        <p class="game-description">Cascading mega-ways slot</p>
+                        <div class="game-meta">
+                            <span class="game-stakes">$0.50 — $250</span>
+                            <span class="game-badge">New</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP Lounge -->
+    <section class="vip" id="vip">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-label">Exclusive Membership</div>
+                <h2 class="section-title">The VIP Lounge</h2>
+                <p class="section-subtitle">Elevated privileges, personal service, unmatched rewards</p>
+            </div>
+            
+            <div class="vip-grid">
+                <div class="vip-card reveal-up" data-tier="emerald">
+                    <div class="vip-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <polygon points="30,10 40,25 30,40 20,25" fill="url(#emeraldGradient)" opacity="0.8"/>
+                            <polygon points="30,10 40,25 30,40 20,25" fill="none" stroke="#047857" stroke-width="1.5"/>
+                            <defs>
+                                <linearGradient id="emeraldGradient" x1="0" y1="0" x2="0" y2="1">
+                                    <stop stop-color="#10b981"/>
+                                    <stop offset="1" stop-color="#047857"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="vip-tier">Emerald</h3>
+                    <div class="vip-requirement">$10K+ Monthly Volume</div>
+                    <ul class="vip-perks">
+                        <li>5% Daily Cashback</li>
+                        <li>Priority Withdrawals</li>
+                        <li>Dedicated Account Manager</li>
+                        <li>Exclusive Game Access</li>
+                        <li>Birthday Bonus</li>
+                    </ul>
+                    <a href="signup.html" class="vip-cta">Apply Now</a>
+                </div>
+                
+                <div class="vip-card vip-card-featured reveal-up" data-tier="sapphire">
+                    <div class="vip-badge">Most Popular</div>
+                    <div class="vip-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <polygon points="30,8 42,22 38,38 22,38 18,22" fill="url(#sapphireGradient)" opacity="0.9"/>
+                            <polygon points="30,8 42,22 38,38 22,38 18,22" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+                            <defs>
+                                <linearGradient id="sapphireGradient" x1="0" y1="0" x2="0" y2="1">
+                                    <stop stop-color="#3b82f6"/>
+                                    <stop offset="1" stop-color="#1e40af"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="vip-tier">Sapphire</h3>
+                    <div class="vip-requirement">$50K+ Monthly Volume</div>
+                    <ul class="vip-perks">
+                        <li>10% Daily Cashback</li>
+                        <li>Instant Withdrawals</li>
+                        <li>Personal VIP Concierge</li>
+                        <li>Private Table Access</li>
+                        <li>Luxury Gifts & Events</li>
+                        <li>Custom Betting Limits</li>
+                    </ul>
+                    <a href="signup.html" class="vip-cta">Apply Now</a>
+                </div>
+                
+                <div class="vip-card reveal-up" data-tier="diamond">
+                    <div class="vip-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <polygon points="30,10 45,25 30,45 15,25" fill="url(#diamondGrad)" opacity="0.95"/>
+                            <polygon points="30,10 45,25 30,45 15,25" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+                            <line x1="30" y1="25" x2="30" y2="45" stroke="#8B7355" stroke-width="0.5" opacity="0.5"/>
+                            <line x1="15" y1="25" x2="45" y2="25" stroke="#8B7355" stroke-width="0.5" opacity="0.5"/>
+                            <defs>
+                                <linearGradient id="diamondGrad" x1="0" y1="0" x2="1" y2="1">
+                                    <stop stop-color="#D4AF37"/>
+                                    <stop offset="1" stop-color="#8B7355"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="vip-tier">Diamond</h3>
+                    <div class="vip-requirement">Invitation Only</div>
+                    <ul class="vip-perks">
+                        <li>15% Daily Cashback</li>
+                        <li>No Withdrawal Limits</li>
+                        <li>24/7 Elite Concierge</li>
+                        <li>Fully Private Tables</li>
+                        <li>Exclusive Events & Travel</li>
+                        <li>Bespoke Experiences</li>
+                        <li>Personal Game Development</li>
+                    </ul>
+                    <button class="vip-cta">By Invitation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prestige Section -->
+    <section class="prestige" id="prestige">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-label">Why Luna Noir</div>
+                <h2 class="section-title">Uncompromising Excellence</h2>
+            </div>
+            
+            <div class="prestige-grid">
+                <div class="prestige-card reveal-up">
+                    <div class="prestige-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="18" stroke="url(#prestigeGrad1)" stroke-width="2" fill="none"/>
+                            <path d="M20 30 L28 38 L42 22" stroke="#047857" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="prestigeGrad1" x1="0" y1="0" x2="1" y2="1">
+                                    <stop stop-color="#047857"/>
+                                    <stop offset="1" stop-color="#10b981"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="prestige-title">Instant Withdrawals</h3>
+                    <p class="prestige-description">Your winnings, your wallet. Crypto and fiat payouts processed in under 60 seconds.</p>
+                </div>
+                
+                <div class="prestige-card reveal-up">
+                    <div class="prestige-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <rect x="15" y="20" width="30" height="24" rx="2" stroke="url(#prestigeGrad2)" stroke-width="2" fill="none"/>
+                            <circle cx="30" cy="32" r="4" fill="#1e40af"/>
+                            <path d="M30 15 L30 20" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M30 44 L30 49" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M15 32 L10 32" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M50 32 L45 32" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="prestigeGrad2" x1="0" y1="0" x2="1" y2="0">
+                                    <stop stop-color="#1e40af"/>
+                                    <stop offset="1" stop-color="#3b82f6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="prestige-title">Private Tables</h3>
+                    <p class="prestige-description">Invite-only gaming rooms with custom rules, dedicated dealers, and complete discretion.</p>
+                </div>
+                
+                <div class="prestige-card reveal-up">
+                    <div class="prestige-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <path d="M30 10 L35 22 L48 24 L39 33 L41 46 L30 40 L19 46 L21 33 L12 24 L25 22 Z" stroke="url(#prestigeGrad3)" stroke-width="2" fill="none"/>
+                            <circle cx="30" cy="30" r="6" fill="#D4AF37" opacity="0.3"/>
+                            <defs>
+                                <linearGradient id="prestigeGrad3" x1="0" y1="0" x2="1" y2="1">
+                                    <stop stop-color="#D4AF37"/>
+                                    <stop offset="1" stop-color="#8B7355"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="prestige-title">VIP Concierge</h3>
+                    <p class="prestige-description">A dedicated personal manager available 24/7 for your every gaming and lifestyle need.</p>
+                </div>
+                
+                <div class="prestige-card reveal-up">
+                    <div class="prestige-icon">
+                        <svg viewBox="0 0 60 60" fill="none">
+                            <path d="M15 35 C15 25 22 18 30 18 C38 18 45 25 45 35" stroke="url(#prestigeGrad4)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                            <circle cx="30" cy="35" r="8" stroke="#047857" stroke-width="2" fill="none"/>
+                            <path d="M30 27 L30 35 L35 35" stroke="#047857" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="prestigeGrad4" x1="0" y1="0" x2="1" y2="0">
+                                    <stop stop-color="#047857"/>
+                                    <stop offset="1" stop-color="#10b981"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="prestige-title">Crypto Ready</h3>
+                    <p class="prestige-description">Seamless Bitcoin, Ethereum, and USDT deposits with enhanced privacy and speed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Licensing -->
+    <section class="trust">
+        <div class="container">
+            <div class="trust-content reveal-up">
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="8" y="8" width="24" height="24" rx="2" stroke="#D4AF37" stroke-width="1.5" fill="none"/>
+                            <path d="M15 20 L18 23 L26 15" stroke="#047857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Curaçao Licensed</span>
+                    </div>
+                    <div class="trust-badge">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="12" stroke="#1e40af" stroke-width="1.5" fill="none"/>
+                            <path d="M20 14 L20 20 L24 20" stroke="#1e40af" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>SSL Encrypted</span>
+                    </div>
+                    <div class="trust-badge">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect x="10" y="12" width="20" height="16" rx="2" stroke="#047857" stroke-width="1.5" fill="none"/>
+                            <circle cx="20" cy="20" r="3" fill="#047857"/>
+                        </svg>
+                        <span>Provably Fair</span>
+                    </div>
+                </div>
+                <div class="trust-disclaimer">
+                    <p>18+ only. Gamble responsibly. Luna Noir promotes responsible gaming and provides tools to help you stay in control.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="about">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 2L25 15H38L27.5 23L32 36L20 28L8 36L12.5 23L2 15H15L20 2Z" fill="url(#goldGradientFooter)"/>
+                            <defs>
+                                <linearGradient id="goldGradientFooter" x1="20" y1="2" x2="20" y2="36" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#D4AF37"/>
+                                    <stop offset="1" stop-color="#8B7355"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="logo-text">LUNA NOIR</span>
+                    </div>
+                    <p class="footer-tagline">Where fortune meets elegance.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-heading">Games</h4>
+                    <ul>
+                        <li><a href="#games">Blackjack</a></li>
+                        <li><a href="#games">Roulette</a></li>
+                        <li><a href="#games">Poker</a></li>
+                        <li><a href="#games">Baccarat</a></li>
+                        <li><a href="#games">Slots</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="plans.html">Membership Plans</a></li>
+                        <li><a href="affiliate.html">Affiliate Program</a></li>
+                        <li><a href="#vip">VIP Program</a></li>
+                        <li><a href="#about">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul>
+                        <li><a href="#about">Help Center</a></li>
+                        <li><a href="#about">Responsible Gaming</a></li>
+                        <li><a href="#about">Terms & Conditions</a></li>
+                        <li><a href="#about">Privacy Policy</a></li>
+                        <li><a href="#about">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Luna Noir. Licensed and regulated by the Government of Curaçao.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game Modal -->
+    <div class="modal" id="gameModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content injected here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
